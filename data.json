@@ -77,7 +77,8 @@
       "date": "11月13日（金）10時～",
       "agenda": "ダッシュボード初期版の実装・中間検証①",
       "agenda_en": "Dashboard Prototype Review",
-      "status": "todo"
+      "status": "done",
+      "attendees": "伊東様、倉田、油井"
     },
     {
       "type": "現場訪問",
@@ -86,7 +87,8 @@
       "date": "12月2日（水）13時～",
       "agenda": "実データでの検証・運用ルール策定",
       "agenda_en": "Live Testing & Sales Team Feedback",
-      "status": "todo"
+      "status": "done",
+      "attendees": "伊東様、倉田"
     },
     {
       "type": "現場訪問",
