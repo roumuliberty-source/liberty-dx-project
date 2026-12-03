@@ -111,25 +111,18 @@
   ],
   "budgets": [
     {
-      "item": "備品費：データ分析・AI開発専用端末（高性能PC）",
+      "item": "備品購入費：専用デスクトップPC（RPA稼働用端末）",
       "item_en": "Outsourcing: GA4 Tag & Initial Setup",
-      "amount": 210000,
-      "status": "todo",
+      "amount": 180352,
+      "status": "wip",
       "assignee": "人事労務(倉田)"
     },
     {
-      "item": "利用料：業務自動化AIツール・API年間ライセンス\n※ChatGPT Team / Claude / 自動連携コネクター等（内製自動化環境）",
+      "item": "使用料：Claude Code　Team Plan",
       "item_en": "Subscription: Data Connector (6 mos)",
-      "amount": 120000,
-      "status": "todo",
+      "amount": 42468,
+      "status": "wip",
       "assignee": "人事労務(倉田)"
-    },
-    {
-      "item": "研修費：人事労務DX・実践AI活用リスキリング研修\n※外部専門家による現場主導のデータ分析・業務自動化の実践研修",
-      "item_en": "Tools: Internal Testing Licenses",
-      "amount": 120000,
-      "status": "todo",
-      "assignee": "事務局(倉田)"
     }
   ],
   "tasks": [
