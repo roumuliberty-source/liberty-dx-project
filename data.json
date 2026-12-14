@@ -121,7 +121,7 @@
     {
       "item": "使用料：Claude Code　Team Plan",
       "item_en": "Subscription: Data Connector (6 mos)",
-      "amount": 42468,
+      "amount": 38604,
       "status": "wip",
       "assignee": "人事労務(倉田)"
     }
@@ -207,7 +207,7 @@
       "task": "最終伴走支援（第4回）：RPA試作確認・全体調整",
       "task_en": "New Collaboration Task",
       "due": "12月中旬",
-      "status": "todo",
+      "status": "wip",
       "note": "・初期登録RPAの動作確認、求人フォーム最終調整、実績報告に向けた効果測定基準の確認",
       "note_en": "-"
     },
