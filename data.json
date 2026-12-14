@@ -97,7 +97,8 @@
       "date": "12月11日（金）14時～",
       "agenda": "成果検証・社内自走化・事例集準備",
       "agenda_en": "Final Delivery, Handover & Reporting",
-      "status": "todo"
+      "status": "done",
+      "attendees": "伊東様、倉田"
     },
     {
       "type": "成果発表会",
@@ -158,7 +159,7 @@
       "task": "静岡市DX補助金 交付申請書類の作成・提出",
       "task_en": "New Collaboration Task",
       "due": "12月上旬",
-      "status": "wip",
+      "status": "done",
       "note": "・様式第1〜5号および見積書・AI料金スクショを提出（交付決定通知の受領後にPC・AIを発注）",
       "note_en": "-"
     },
