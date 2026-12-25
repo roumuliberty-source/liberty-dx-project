@@ -101,10 +101,21 @@
       "attendees": "伊東様、倉田"
     },
     {
-      "type": "成果発表会",
+      "type": "成果発表会　合同リハーサル",
       "type_en": "Seminar",
       "round": "第11回",
-      "date": "翌年2月2日（予定）",
+      "date": "2027年1月13日（水）14時～",
+      "agenda": "合同リハーサル",
+      "agenda_en": "New Topic",
+      "attendees": "",
+      "attendees_en": "",
+      "status": "todo"
+    },
+    {
+      "type": "成果発表会",
+      "type_en": "Seminar",
+      "round": "第12回",
+      "date": "2027年2月2日（火）10時30分～",
       "agenda": "成果発表会（3時間程度）",
       "agenda_en": "New Topic",
       "status": "todo"
